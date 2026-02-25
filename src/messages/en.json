@@ -1,0 +1,12 @@
+{
+  "nav": { "home": "Home", "about": "About", "experience": "Experience", "skills": "Skills", "projects": "Projects", "contact": "Contact" },
+  "hero": { "greeting": "Hello, I'm", "name": "Komal", "title": "Data Analyst & Media Professional", "description": "Detail-oriented professional with strong foundation in data handling, reporting, and technical coordination.", "cta": { "contact": "Get In Touch" } },
+  "about": { "title": "About Me", "subtitle": "Detail-oriented professional with strong foundation in data handling", "description": "Graduate with strong foundation in data handling, reporting, and technical coordination with hands-on experience in Power BI, MS Excel, and data analytics." },
+  "experience": { "title": "Work Experience", "subtitle": "Professional journey in data analytics and media", "positions": [{ "title": "Media & Communication Associate", "company": "Awasti Group of Institute", "location": "Chandigarh, India", "period": "November 2021 - Present", "type": "Full Time", "description": "Managed and analyzed institutional data using Power BI and MS Excel.", "achievements": ["Designed dashboards for academic and media insights", "Coordinated digital communication activities", "Performed data entry and validation"] }] },
+  "skills": { "title": "Skills", "subtitle": "Technical and business skills", "categories": { "tools": "Tools", "data": "Data Skills", "business": "Business Skills", "programming": "Programming" } },
+  "projects": { "title": "Certifications", "subtitle": "Professional certifications", "items": [{ "name": "Big Data Analytics", "provider": "Mar 2024 - Jun 2024", "description": "Big data ecosystems, Hadoop, Spark" }, { "name": "Digital Marketing", "provider": "Jan 2024 - Feb 2024", "description": "SEO, analytics tools" }, { "name": "Android Development", "provider": "Jan 2019 - Dec 2019", "description": "Android Studio" }] },
+  "additional": { "achievements": "Gold Medalist; Science Quiz Winner; Math Olympiad Winner", "languages": "English, Hindi, Punjabi" },
+  "contact": { "title": "Get In Touch", "subtitle": "Let's connect!", "form": { "name": "Name", "email": "Email", "subject": "Subject", "message": "Message", "send": "Send", "sending": "Sending..." }, "success": "Message sent!", "error": "Failed to send." },
+  "footer": { "rights": "All rights reserved." },
+  "common": { "scrollDown": "Scroll Down", "experience": "Years", "projects": "Projects" }
+}
