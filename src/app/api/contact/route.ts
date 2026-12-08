@@ -21,14 +21,19 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Please enter a valid email address' }, { status: 400 })
   }
 
-  await appendMessage({
-    id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-    receivedAt: new Date().toISOString(),
-    name,
-    email,
-    subject,
-    message,
-  })
+  try {
+    await appendMessage({
+      id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+      receivedAt: new Date().toISOString(),
+      name,
+      email,
+      subject,
+      message,
+    })
+  } catch (err) {
+    console.error('Failed to store message:', err)
+    return NextResponse.json({ error: 'Could not save message' }, { status: 500 })
+  }
 
   return NextResponse.json({ ok: true }, { status: 201 })
 }
