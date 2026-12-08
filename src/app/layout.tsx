@@ -7,8 +7,8 @@ import { LanguageProvider } from '@/contexts/LanguageContext'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Komal Bhayana - Data Analyst & Media Professional',
-  description: 'Portfolio of Komal Bhayana, a detail-oriented data analyst with expertise in Power BI, Excel, and data-driven reporting.',
+  title: 'Komal Bhayana - Digital Marketing & SEO Specialist | AI/ML Automation Enthusiast | Data Analyst',
+  description: 'Portfolio of Komal Bhayana, a Data Analyst and MIS professional specializing in digital marketing and SEO, with expertise in Power BI, Excel, SQL, and data-driven reporting, currently pursuing M.Sc. in Data Science and Analytics.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
